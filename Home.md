@@ -1,6 +1,6 @@
 Nem's qmk_firmware wiki
 
-![layout-preonic-nem](preonic-nem.png)
+![layout-preonic-nem](./preonic-nem.png)
 
 [custom layout](http://www.keyboard-layout-editor.com/#/gists/661280cd18f605646c25acc7768aa74f)
 
